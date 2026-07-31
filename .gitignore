@@ -1,6 +1,4 @@
 *.iso
 *.cpio.gz
 *.old
-rootfs/var/cache/apt/
-rootfs/var/lib/apt/lists/
-rootfs/var/log/
+*.qcow2
